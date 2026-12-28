@@ -111,4 +111,22 @@ export const advancedPlaybook: PlaybookTicket[] = [
       'Once you have found the rule that applies, either fix the condition (for example make the right SO Primary, or regenerate an expired SO) or explain to the rep why the box is hidden. **(check with team on the correct fix for each case)**',
     ],
   },
+  {
+    id: 'account-consolidation-request',
+    category: 'Billing',
+    issue: 'Consolidation — move a customer\'s plan, contract and ARR into a new, empty monday account',
+    errorMessage: 'N/A — rep ticket: "customer signed up in the wrong region / has a duplicate environment / wants everything in one new account"',
+    reason:
+      'A consolidation applies only when the target account is new (no ARR, no active contract). If the target already has ARR it is a merge and the rep runs it in CPQ instead. Consolidations change ARR, so CCO approval is required before we touch anything, and the source will show churn in reporting unless it is reason-coded correctly.',
+    resolution: [
+      'Confirm the target is genuinely empty (no ARR, no active contract). If not, redirect the rep to the Contract Merge process in Deck 5.',
+      'Request CCO approval for the ARR change and hold the ticket. Do not start until it is granted. Never cancel the live source contract to make the move "easier".',
+      'Make sure the rep has told the customer which data-migration window applies (7-day none / 60-day self-serve / R&D-assisted) and that data does not move with the contract.',
+      'BigBrain → Admin → Consolidation: move the plan and active contract to the target and set target ARR. This cancels the source plan as part of the same action.',
+      'If the source has no monday Account of its own in Salesforce, move the monday Account to the target. Set the source\'s Monday Account Status = Consolidated by hand (the BB→SF sync for this is broken) and confirm the destination banner.',
+      'Apply churn reason code "move to another account" on the source and verify its ARR is 0. Check Salesforce and BigBrain agree on ARR, status and banner.',
+      'Ask the rep to close every open opp on the source as Closed Lost, except the Renewal Opp (pending confirmation of its treatment).',
+      'Track the migration window on the ticket and close/cancel the source account when it ends. This is not automatic.',
+    ],
+  },
 ];

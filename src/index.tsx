@@ -239,11 +239,11 @@ export default function BusinessSupportOnboardingDeck() {
         slide.relatedTickets?.includes(ticketId) || slide.relatedCategory === category,
     );
 
-  const goToPlaybook = (category: string, ticketId?: string) => {
+  const goToPlaybook = (category: string, ticketId?: string, target: View = 'playbook') => {
     setSearchQuery('');
     setSelectedCategory(category);
     setExpandedTicketId(ticketId ?? null);
-    setView('playbook');
+    setView(target);
   };
 
   const renderHome = () => (
@@ -638,14 +638,17 @@ export default function BusinessSupportOnboardingDeck() {
                 All {currentSlide.relatedCategory} tickets →
               </button>
               {currentSlide.relatedTickets?.map((ticketId) => {
-                const ticket = ticketPlaybook.find((entry) => entry.id === ticketId);
+                const basicTicket = ticketPlaybook.find((entry) => entry.id === ticketId);
+                const ticket = basicTicket ?? advancedPlaybook.find((entry) => entry.id === ticketId);
                 if (!ticket) return null;
                 return (
                   <button
                     key={ticketId}
                     type="button"
                     className={styles.relatedLink}
-                    onClick={() => goToPlaybook(ticket.category, ticket.id)}
+                    onClick={() =>
+                      goToPlaybook(ticket.category, ticket.id, basicTicket ? 'playbook' : 'advanced')
+                    }
                   >
                     {ticket.issue} →
                   </button>
