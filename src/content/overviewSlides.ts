@@ -92,7 +92,7 @@ export const overviewSlides: OverviewSlide[] = [
     id: 'urgency-tagging',
     title: 'Urgency tagging done right',
     bullets: [
-      'Critical 🚨 — active business damage: deal blocked from closing today, customer-facing outage, month-end financial impact.',
+      'Critical 🚨 — active business damage: deal blocked from closing today, customer-facing outage, month-end financial impact. **First-response SLA: 1–4 hours.**',
       'High 🔴 — genuine SLA risk or a deal blocked this week. Reserve it — over-tagging High buries real urgency.',
       'Medium 🔵 — the default for standard requests. Most tickets belong here.',
       'Low 🟢 — nice-to-have, no time pressure, informational.',
