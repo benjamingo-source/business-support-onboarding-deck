@@ -27,7 +27,7 @@
 
 .content {
   padding: var(--spacing-xl);
-  max-width: 1400px;
+  max-width: 1800px;
   margin: 0 auto;
 }
 
@@ -202,18 +202,21 @@
 
 .deckGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: var(--spacing-large);
-  margin-top: var(--spacing-large);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  gap: 32px;
+  margin-top: 32px;
 }
 
 .deckCard {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-medium);
-  padding: var(--spacing-large);
+  gap: var(--spacing-large);
+  padding: 24px;
+  min-height: 240px;
+  min-width: 0;
+  box-sizing: border-box;
   border: 1px solid var(--ui-border-color);
-  border-top: 6px solid #ff3d57;
+  border-top: 8px solid #ff3d57;
   border-radius: var(--border-radius-medium);
   background-color: var(--secondary-background-color);
   cursor: pointer;
@@ -238,9 +241,20 @@
   background: linear-gradient(180deg, var(--primary-selected-color) 0%, var(--secondary-background-color) 60%);
 }
 
+.deckCard h2 {
+  font-size: 24px;
+  line-height: 1.25;
+}
+
+.deckCard p,
+.deckCard span {
+  font-size: 16px;
+  line-height: 1.5;
+}
+
 .deckIcon {
-  width: 48px;
-  height: 48px;
+  width: 56px;
+  height: 56px;
   border-radius: var(--border-radius-small);
   display: flex;
   align-items: center;
