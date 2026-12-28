@@ -84,7 +84,7 @@ export const policySlides: OverviewSlide[] = [
     ],
     link: {
       label: 'Open the ARR Recognition Policy →',
-      url: 'https://docs.google.com/document/d/1XqnP7ocWJxGyrdhVTe-9PU7mxMZXgqNd/edit',
+      url: 'https://docs.google.com/document/d/1FralWjswtz2716Rledii65leAFuai4Hi8itJgUBGidM/edit?tab=t.0',
     },
     relatedConcepts: ['sfcpq-what-is-arr', 'sfcpq-arr-recognition', 'sfcpq-renewals', 'sfcpq-cc-claims', 'sfcpq-arr-revival'],
     relatedCategory: 'Renewals & ARR',
