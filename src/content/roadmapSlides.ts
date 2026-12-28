@@ -62,28 +62,6 @@ export const roadmapSlides: OverviewSlide[] = [
     ],
   },
   {
-    id: 'road-daily',
-    title: '☀️ Your daily 10 minutes',
-    bullets: [
-      '📊 Open the tracker. Read the daily brief and the concept of the day.',
-      '📚 Open that concept in Deck 2 from the slide outline, then follow its chips to the Deck 3 ticket and the Deck 4 policy behind it.',
-      '👀 Skim new Business Lounge tickets. Search Deck 3 by the error text before asking anyone.',
-    ],
-    deckLinks: [
-      { label: 'Deck 2 — Salesforce & CPQ', view: 'sfcpq' },
-      { label: 'Deck 3 — Ticketing Playbook', view: 'playbook' },
-    ],
-  },
-  {
-    id: 'road-weekly',
-    title: '📆 Your Friday 20 minutes',
-    bullets: [
-      '📝 Take the weekly quiz in the tracker. Each wrong answer points to a deck and slide.',
-      '📖 Reread those slides before your 1:1.',
-      '💬 Log the 1:1. Anything your manager explained that isn\'t in the deck yet: tell Business Support so it gets added.',
-    ],
-  },
-  {
     id: 'road-links',
     title: '🔗 Your links',
     bullets: [
