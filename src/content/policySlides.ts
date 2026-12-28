@@ -34,6 +34,12 @@ export const policySlides: OverviewSlide[] = [
       label: 'Open the Opt-Out Policy →',
       url: 'https://docs.google.com/document/d/18j9GMWURIfjGS4lT7PNFELrgBa6Gejmt5oyhFEnXoWc/edit?tab=t.0',
     },
+    extraLinks: [
+      {
+        label: 'Open the Opt-Out process →',
+        url: 'https://claude.ai/artifact/NrrXKDfQ7ciiMjxk8hgVMW?sk=IDUFpbBVziFQEAb8CN9Y4g',
+      },
+    ],
     relatedConcepts: ['sfcpq-opp-lifecycle', 'sfcpq-opportunities', 'sfcpq-contracts'],
     relatedCategory: 'Opportunities',
     relatedTickets: ['locked-opportunity-edit', 'expansion-closed-as-renewal'],

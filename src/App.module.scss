@@ -369,7 +369,8 @@
 
 .policyLink {
   display: inline-block;
-  margin-top: var(--spacing-xl);
+  margin-top: 32px;
+  margin-right: 16px;
   padding: var(--spacing-small) var(--spacing-large);
   border-radius: var(--border-radius-medium);
   background-color: var(--primary-color);

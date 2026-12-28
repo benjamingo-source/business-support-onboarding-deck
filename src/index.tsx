@@ -578,6 +578,17 @@ export default function BusinessSupportOnboardingDeck() {
             {currentSlide.link.label}
           </a>
         )}
+        {currentSlide.extraLinks?.map((extra) => (
+          <a
+            key={extra.url}
+            href={extra.url}
+            target="_blank"
+            rel="noopener noreferrer"
+            className={styles.policyLink}
+          >
+            {extra.label}
+          </a>
+        ))}
         {currentSlide.relatedPolicies && currentSlide.relatedPolicies.length > 0 && (
           <div className={styles.relatedBox}>
             <Text ellipsis={false} type="text2" weight="bold">
