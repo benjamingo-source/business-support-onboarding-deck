@@ -38,7 +38,7 @@ export const roadmapSlides: OverviewSlide[] = [
     title: '🏗️ Phase 2 — Building (weeks 5–8)',
     bullets: [
       '🔁 Deck 5 Processes becomes your daily companion; Deck 7 Advanced Playbook replaces Deck 3 as your default reference.',
-      '🧭 Route with confidence using Deck 6: before opening a ticket, know whether it is ours, RevOps, Finance, Deal Desk, or Legal.',
+      '🧭 Route with confidence using Deck 6: before opening a ticket, know whether it is ours, RevOps, Finance, Deal Desk, Deal Acceleration (any non-standard deal), or Legal.',
       '✍️ Draft **two Deck 7 entries** from tickets you resolved yourself. If you can write the steps, you know it. **(check with team)**',
       '📈 Independent ARR and CPQ work: recognition overrides, CC claims, and quote-type issues without a second pair of eyes.',
     ],

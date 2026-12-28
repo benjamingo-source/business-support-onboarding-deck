@@ -49,11 +49,11 @@ export const escalationSlides: OverviewSlide[] = [
   },
   {
     id: 'esc-deal-desk',
-    title: '🤝 Deal Desk — big free-seat asks, non-standard pricing & approvals',
+    title: '🤝 Deal Desk — big free-seat asks & approvals',
     bullets: [
       '🎁 **Free seats, products & trials above the Business Support tier** (or any Enterprise / >$20K ARR account) go to Deal Desk per the Free Seats & Trials policy.',
       '🤖 **AI credit grants** — Deal Desk is one of the three teams allowed to grant (with CX and Business Lounge). If a rep asks us for credits *without* approval attached, send it back rather than escalating.',
-      '💸 **Pricing exceptions and approval-tier questions** on a quote — Deal Desk owns the commercial decision **(check with team: exact hand-off rule for stuck approvals vs. genuine approval bugs)**.',
+      '💸 **Approval-tier questions** on a quote — Deal Desk owns the commercial decision **(check with team: exact hand-off rule for stuck approvals vs. genuine approval bugs)**. A pricing exception or any other non-standard deal goes to **Deal Acceleration**, not Deal Desk.',
     ],
     relatedConcepts: ['sfcpq-approvals'],
     relatedPolicies: ['policy-free-seats-trials', 'policy-ai-credit-grant'],
@@ -106,7 +106,7 @@ export const escalationSlides: OverviewSlide[] = [
     title: '🏢 Payments, Deal Acceleration, Territory S&O, Customer Intelligence & Sales Desk',
     bullets: [
       '💳 **Payments (Billing Dev)** — subscription lifecycle bugs, CC payment failures, quote-calculation infrastructure. If the customer paid and BigBrain disagrees, it is usually theirs.',
-      '🚀 **Deal Acceleration** — non-standard or out-of-policy deals that need an exception. When you can\'t tell who owns something commercial, send it here.',
+      '🚀 **Deal Acceleration** — **every non-standard deal is escalated here**, including out-of-policy deals and pricing exceptions. When you can\'t tell who owns something commercial, send it here too.',
       '🗺️ **Territory S&O** — account hierarchies and company structures in Salesforce (which Company sits under which Global Company).',
       '🧠 **Customer Intelligence** — BigBrain views and customer metadata.',
       '🤝 **Sales Desk** — the partners-only version of Business Support. Partner-only issues go there, not to us.',

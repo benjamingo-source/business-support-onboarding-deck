@@ -109,7 +109,7 @@ export const overviewSlides: OverviewSlide[] = [
       '🧠 **Customer Intelligence** — BigBrain views and customer data / metadata (the Espresso tool).',
       '💳 **Payments (Billing Dev)** — subscriptions lifecycle, CC bugs, payment infrastructure, quote calculation.',
       '🧾 **Finance Controllers & Finance Billing** — Controllers validate financial decisions and approve unusual contract terms; Billing owns billing entities and invoice changes. Their yes = go.',
-      '🚀 **Deal Acceleration** — non-standard / out-of-policy deals that need an exception. Send here when coverage is unclear.',
+      '🚀 **Deal Acceleration** — every non-standard / out-of-policy deal is escalated here, including pricing exceptions. Send here when coverage is unclear too.',
       '💬 **CX** — platform support for customers (we redirect; we are business support, not platform support). **Sales Desk** — the partners-only version of us.',
       '❓ TO CONFIRM: does Business Support sit inside BizTech or under RevOps? Verify internally and update this slide.',
     ],
