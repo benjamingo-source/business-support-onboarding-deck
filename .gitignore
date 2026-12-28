@@ -2,3 +2,7 @@
 .zth/
 build/
 node_modules/
+
+# local tooling config
+.claude/
+.cursor/
