@@ -34,15 +34,17 @@
 .deckNav {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-small);
-  padding: var(--spacing-small) var(--spacing-xl);
+  column-gap: 20px;
+  row-gap: 14px;
+  padding: 16px 32px;
   border-bottom: 1px solid var(--ui-border-color);
   background-color: var(--secondary-background-color);
 }
 
 .deckNavItem,
 .deckNavActive {
-  padding: var(--spacing-xs) var(--spacing-medium);
+  margin: 0 4px;
+  padding: 10px 22px;
   border-radius: 20px;
   border: 1px solid transparent;
   background: none;
@@ -66,8 +68,8 @@
 
 .slideLayout {
   display: grid;
-  grid-template-columns: 340px minmax(0, 1fr);
-  gap: var(--spacing-xl);
+  grid-template-columns: 320px minmax(0, 1fr);
+  gap: 48px;
   align-items: start;
 
   @media (max-width: 960px) {
@@ -264,7 +266,7 @@
 }
 
 .slideCard {
-  padding: var(--spacing-xl);
+  padding: 32px 36px;
   border: 1px solid var(--ui-border-color);
   border-radius: var(--border-radius-medium);
   background-color: var(--secondary-background-color);
@@ -280,7 +282,7 @@
   height: 6px;
   border-radius: 3px;
   background-color: var(--ui-border-color);
-  margin-bottom: var(--spacing-large);
+  margin-bottom: 28px;
   overflow: hidden;
 }
 
@@ -293,13 +295,13 @@
 
 .slideCardDeck {
   position: relative;
-  padding: calc(var(--spacing-xl) * 1.5);
+  padding: 56px 64px;
   border: 1px solid var(--ui-border-color);
   border-left: 6px solid #ff3d57;
   border-radius: var(--border-radius-big, 16px);
   background-color: var(--secondary-background-color);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
-  min-height: 480px;
+  min-height: 560px;
   min-width: 0;
   overflow: hidden;
   word-break: break-word;
@@ -343,7 +345,7 @@
 }
 
 .slideTitle {
-  margin-bottom: var(--spacing-large);
+  margin-bottom: 40px;
 }
 
 .bulletListDeck {
@@ -351,17 +353,17 @@
   padding-left: var(--spacing-large);
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-large);
-  font-size: 20px;
-  line-height: 1.6;
+  gap: 28px;
+  font-size: 22px;
+  line-height: 1.7;
 
   li::marker {
     color: #00c875;
   }
 
   li > * {
-    font-size: 20px !important;
-    line-height: 1.6 !important;
+    font-size: 22px !important;
+    line-height: 1.7 !important;
   }
 }
 
@@ -384,16 +386,16 @@
 }
 
 .videoBox {
-  margin-top: var(--spacing-xl);
+  margin-top: 40px;
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-small);
+  gap: 16px;
 }
 
 .videoGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-  gap: var(--spacing-medium);
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
 }
 
 .videoCard {
@@ -444,20 +446,20 @@
 }
 
 .relatedBox {
-  margin-top: var(--spacing-xl);
-  padding: var(--spacing-medium) var(--spacing-large);
+  margin-top: 40px;
+  padding: 20px 28px;
   border-radius: var(--border-radius-medium);
   background-color: var(--primary-selected-color);
   border-left: 4px solid #00c875;
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-small);
+  gap: 16px;
 }
 
 .relatedLinks {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-small);
+  gap: 12px;
 }
 
 .relatedLink {
@@ -499,7 +501,7 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  margin-top: var(--spacing-large);
+  margin-top: 32px;
 }
 
 
@@ -508,14 +510,14 @@
 }
 
 .searchRow {
-  margin-bottom: var(--spacing-medium);
+  margin-bottom: 24px;
 }
 
 .categoryChips {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-small);
-  margin-bottom: var(--spacing-large);
+  gap: 12px;
+  margin-bottom: 32px;
 }
 
 .chip,
@@ -544,23 +546,23 @@
 .ticketList {
   display: flex;
   flex-direction: column;
-  gap: var(--spacing-medium);
+  gap: 24px;
 }
 
 .ticketMeta {
   display: flex;
   flex-wrap: wrap;
-  gap: var(--spacing-small);
-  margin-bottom: var(--spacing-small);
+  gap: 12px;
+  margin-bottom: 16px;
 }
 
 .ticketSection {
-  margin-top: var(--spacing-medium);
+  margin-top: 28px;
   word-break: break-word;
   overflow-wrap: break-word;
 
   &:first-of-type {
-    margin-top: var(--spacing-small);
+    margin-top: 16px;
   }
 }
 
@@ -590,12 +592,12 @@
 
 .ticketSection > *,
 .ticketSection .resolutionList li > * {
-  font-size: 18px !important;
-  line-height: 1.6 !important;
+  font-size: 19px !important;
+  line-height: 1.7 !important;
 }
 
 .ticketSection .resolutionList {
-  gap: var(--spacing-small);
+  gap: 14px;
 }
 
 .ticketToggle {
