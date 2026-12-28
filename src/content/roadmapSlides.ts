@@ -55,7 +55,6 @@ export const roadmapSlides: OverviewSlide[] = [
       '🧹 Close out the remaining **(check with team)** flags across the decks with confirmed answers — you finish onboarding by improving it.',
       '🎤 Present one deck section to the next new hire or in a team session.',
       '🛠️ Own complex tickets end to end, including the hand-offs described in Deck 6.',
-      '🇬🇧 London office presence per your tracker plan.',
     ],
     deckLinks: [
       { label: 'Deck 6 — Escalation Paths', view: 'escalations' },
